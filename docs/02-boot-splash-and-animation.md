@@ -38,9 +38,8 @@ Restore: `scripts/write-param.sh restore`.
 **Status / caveats**
 
 * Write and read-back verification passed on the real unit and the tablet rebooted normally.
-* The author could not *see* the bootloader screen from the Mac. After the write nobody recorded a photo of the next cold boot, so
-  "no Samsung text at all" is **unconfirmed**. Some text (e.g. the custom-binary/Knox warnings, or strings compiled into the
-  bootloader itself) may not come from `PARAM`, and the bootloader is deliberately not modified.
+* **Confirmed by the owner (2026-12-21):** the Samsung splash is gone on a real boot. Other text (e.g. custom-binary/Knox warnings) may still appear in other
+  states, since the bootloader itself is deliberately not modified.
 * The byte-for-byte image flashed in the original session differed slightly from what `patch_param.py` now produces (JPEG encoder
   settings); behaviour should be the same, but that exact script version was not flashed.
 
