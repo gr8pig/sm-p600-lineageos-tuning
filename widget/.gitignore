@@ -1,0 +1,10 @@
+sdk/
+gen/
+classes/
+dex/
+*.apk
+*.idsig
+res.zip
+AndroidManifest.xml
+local.jks
+sign.pass

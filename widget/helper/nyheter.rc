@@ -1,0 +1,9 @@
+service nyheter /system/bin/sh /system/bin/nyheter-publish
+    user 10151
+    group 10151
+    disabled
+    oneshot
+    seclabel u:r:untrusted_app:s0
+
+on property:sys.boot_completed=1
+    start nyheter

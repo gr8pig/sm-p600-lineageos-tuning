@@ -1,0 +1,9 @@
+service perfboost /system/bin/sh /system/etc/perfboost.sh
+    class late_start
+    user root
+    group root
+    seclabel u:r:su:s0
+
+on property:sys.boot_completed=1
+    write /sys/block/mmcblk0/queue/read_ahead_kb 512
+    start perfboost

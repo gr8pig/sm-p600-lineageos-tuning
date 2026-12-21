@@ -1,0 +1,10 @@
+# NEVER commit: signing keys/passwords, partition backups (hold unit-unique EFS calibration + personal data), firmware, ROM zips
+*.jks
+sign.pass
+backup/
+**/backup/
+*.img
+*.tar
+*.zip
+!docs/**
+.DS_Store
